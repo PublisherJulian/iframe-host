@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Brand Video Player</title>
+
+  <!-- Basic styling -->
+  <style>
+    :root {
+      --bg-color: #f9fafb;
+      --brand-color: #0f172a;
+      --radius: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--brand-color);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    header {
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
+
+    .embed-container {
+      position: relative;
+      width: 90%;
+      max-width: 970px;
+      padding-top: 28%; /* Adjust aspect ratio */
+      border-radius: var(--radius);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      background: #000;
+    }
+
+    iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: var(--radius);
+    }
+
+    footer {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Brand Video Preview</h1>
+  </header>
+
+  <div class="embed-container">
+    <iframe
+      src="https://ad-previews.seenthis.co/play/UF8Kd3SDe.0:d4826278d47bc6b72f1b17c2c5a2c3d6830272f2ec845e4521e3dfa79d6d7422"
+      title="White-Labeled Video Preview"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Your Brand. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
